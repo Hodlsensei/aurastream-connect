@@ -40,7 +40,7 @@ const AgeGate = ({ onVerified }: AgeGateProps) => {
         <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
           <button
             onClick={onVerified}
-            className="gradient-gold rounded-lg px-8 py-3 font-semibold text-primary-foreground transition-all hover:opacity-90 shadow-gold"
+            className="gradient-gold rounded-lg px-8 py-3 font-semibold text-white transition-all hover:opacity-90 shadow-gold"
           >
             I am 18 or older — Enter
           </button>
